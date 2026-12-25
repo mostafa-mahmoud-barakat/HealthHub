@@ -1,0 +1,25 @@
+# Environment files (keep documented examples)
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Prisma generated client and local database artifacts
+**/generated/
+*.db
+*.sqlite
+
+# Logs and local editor/OS files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
